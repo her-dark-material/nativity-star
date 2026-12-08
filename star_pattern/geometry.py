@@ -1,4 +1,4 @@
-"""Geometry for a 'chunky' five-point star dress.
+"""Geometry for a five-point star dress, which covers the crotch.
 
 All units are centimetres. The origin is the centre of the star, x to the right,
 y upwards. The top point of the star points due north.
