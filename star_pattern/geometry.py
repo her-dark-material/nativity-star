@@ -43,7 +43,7 @@ class Measurements:
 class StarDesign:
     """Design choices, independent of the body."""
 
-    tip_allowance: float = 3     # wrist to side star tip, cm
+    tip_allowance: float = 7     # wrist to side star tip, cm
     inner_extra: float = 5      # how much fatter than a regular star, cm
     seam_allowance: float = 1.5    # cm
     arm_angle_deg: float = 13.0    # arms slope down from shoulders (guide only)
